@@ -1,0 +1,11 @@
+AllCops:
+  TargetRubyVersion: 3.3
+  Include:
+    - lib/**/*.rb
+    - patch/**/*.rb
+
+Style/FrozenStringLiteralComment:
+  Enabled: false
+
+Style/MutableConstant:
+  Enabled: false
