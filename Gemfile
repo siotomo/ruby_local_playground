@@ -15,3 +15,6 @@ gem 'zeitwerk' # **オートロード**
 gem 'faraday'
 gem 'json'
 gem 'rubocop'
+
+# rspec
+gem 'rspec'
