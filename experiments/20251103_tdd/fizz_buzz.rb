@@ -1,5 +1,5 @@
 class FizzBuzz
   def self.convert(n)
-    "1"
+    "2"
   end
 end
