@@ -1,9 +1,21 @@
 class FizzBuzz
-  def self.convert(num)
-    return 'fizzbuzz' if num % 15 == 0
-    return 'fizz' if num % 3 == 0
-    return 'buzz' if num % 5 == 0
+  class << self
+    def convert(num)
+      return 'fizzbuzz' if fizz?(num) && buzz?(num)
+      return 'fizz'     if fizz?(num)
+      return 'buzz'     if buzz?(num)
 
-    num.to_s
+      num.to_s
+    end
+
+    private
+
+    def fizz?(num)
+      (num % 3).zero?
+    end
+
+    def buzz?(num)
+      (num % 5).zero?
+    end
   end
 end
