@@ -24,5 +24,10 @@ RSpec.describe FizzBuzz do
       include_examples 'convert with expected output', 5, 'buzz'
       include_examples 'convert with expected output', 10, 'buzz'
     end
+
+    describe '15の倍数の時は、"fizzbuzz"に変換する' do
+      include_examples 'convert with expected output', 15, 'fizzbuzz'
+      include_examples 'convert with expected output', 30, 'fizzbuzz'
+    end
   end
 end
