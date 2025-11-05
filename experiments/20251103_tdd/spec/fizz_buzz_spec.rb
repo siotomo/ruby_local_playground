@@ -13,5 +13,15 @@ RSpec.describe FizzBuzz do
         expect(FizzBuzz.convert(2)).to eq '2'
       end
     end
+
+    describe '3の倍数の時は、"fizz"に変換する' do
+      it '3を渡すと"fizz"を返す' do
+        expect(FizzBuzz.convert(3)).to eq 'fizz'
+      end
+
+      it '6を渡すと"fizz"を返す' do
+        expect(FizzBuzz.convert(6)).to eq 'fizz'
+      end
+    end
   end
 end
